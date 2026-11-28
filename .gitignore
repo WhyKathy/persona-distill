@@ -1,0 +1,8 @@
+.DS_Store
+*.pdf
+*.epub
+*.mobi
+*.azw3
+node_modules/
+__pycache__/
+*.pyc
