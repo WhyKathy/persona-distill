@@ -1,5 +1,7 @@
 # Persona Distill · 人物与书籍蒸馏库
 
+[在线首页](https://whykathy.github.io/persona-distill/) · [GitHub 仓库](https://github.com/WhyKathy/persona-distill)
+
 把一个人的公开表达（X/Twitter、博客、访谈）或一本书，蒸馏成可被 AI Agent 直接调用的紧凑 `SKILL.md`。
 
 ## 目录约定
