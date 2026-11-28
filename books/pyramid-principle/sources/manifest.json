@@ -1,0 +1,27 @@
+{
+  "source": {
+    "title": "金字塔原理：思考、表达和解决问题的逻辑",
+    "title_en": "The Minto Pyramid Principle: Logic in Writing, Thinking and Problem Solving",
+    "author": "Barbara Minto",
+    "translators": ["汪洱", "高愉"],
+    "edition": "南海出版公司 2010-08 第 1 版",
+    "isbn": "978-7-5442-4817-4",
+    "pages": 312,
+    "private_ref": "pyramid-principle-minto-2010.pdf",
+    "sha256": "1b0719183fb01447e0a30cc6f4f46fd531abfe270c68ab89a94352f68931be8f",
+    "access": "private - author only",
+    "extraction": "macOS Vision OCR, 312 pages, 2026-11-28"
+  },
+  "excerpts_file": "notes.md",
+  "anchors": [
+    { "anchor": "Ch.1 p.14-16", "claim": "米勒奇妙数字 7±2；分组+概括把 9 个项目压缩为 3 个" },
+    { "anchor": "App.3 p.290", "claim": "四条基本原则：结论先行/以上统下/归类分组/逻辑递进" },
+    { "anchor": "Ch.1 p.23-24", "claim": "四种逻辑顺序：演绎/时间/结构/程度" },
+    { "anchor": "Ch.4 p.53", "claim": "四种 S-C-Q 映射（任务受阻/已知方案/他人方案/行动未达预期）" },
+    { "anchor": "Ch.5 p.86-88", "claim": "关键句层次用归纳优于演绎；工作表逆时针旋转 90 度" },
+    { "anchor": "Ch.7 p.129-132", "claim": "缺乏思想句掩盖思考不完整；概括本身推动发现漏项" },
+    { "anchor": "Ch.8 p.167-172", "claim": "界定问题四要素 + 五问分三类 + 从左到右再往下转序言" },
+    { "anchor": "Ch.9 p.187-188", "claim": "咨询业 60% 分析无用功；诊断框架与逻辑树必须区分" },
+    { "anchor": "App.3 p.297", "claim": "PPT：图表上部说明信息、故事梗概、排练三遍" }
+  ]
+}

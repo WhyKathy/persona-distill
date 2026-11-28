@@ -81,16 +81,21 @@ books/<slug>/      # 书籍蒸馏：SKILL.md + sources/（只放摘录与指针�
 
 ### 书籍
 
-（待添加）
+| slug | 书名 | 摘录 | 规模 | 私有原文 |
+|------|------|------|------|---------|
+| [pyramid-principle](books/pyramid-principle/) | 金字塔原理（Barbara Minto，2010 中译） | 312 页 OCR 摘录 + 9 条锚点 | 88 行 | `book-sources/pyramid-principle-minto-2010.pdf` |
+
+与网上同类蒸馏的差异：多数只做「结论先行 + MECE + SCQA」的表达层，本版补入原书第 3 篇「界定问题（R1/R2 四要素、五问归类）」、第 9 章「诊断框架 vs 逻辑树」、第 7 章「缺乏思想句」、第 5 章「归纳优于演绎 + 工作表旋转法」。
 
 ## 安装与使用
 
 ```bash
 # 安装单个人物/书籍 skill
 cp -r people/karpathy ~/.workbuddy/skills/karpathy-persona
+cp -r books/pyramid-principle ~/.workbuddy/skills/pyramid-principle
 
 # 使用
-# 对话中说「用 Karpathy 的视角看…」即可触发
+# 对话中说「用 Karpathy 的视角看…」或「按金字塔原理重组这段」即可触发
 ```
 
 ## 局限
