@@ -16,11 +16,43 @@ books/<slug>/      # 书籍蒸馏：SKILL.md + sources/（只放摘录与指针�
 - 激活触发词
 - 核心思维模型 / 判断框架
 - 决策启发（规则表）
-- 表达 DNA（风格）
+- 表达 DNA（风格，人物必需 / 方法论可选）
 - 运作协议
 - 局限说明
 
-不写金句堆砌，不写长篇背景。目标 60–80 行。
+不写金句堆砌，不写长篇背景。目标 60–80 行，上限 100 行。
+
+## 蒸馏准入规则
+
+每条写进 `SKILL.md` 的结论必须同时满足：
+
+1. **可回溯**：人物结论带 T 编号，书籍结论带书页/PDF 页码锚点；`notes.md` 至少 5 处锚点。
+2. **一手优先**：从原文/原始推文归纳；网上已有的二手蒸馏只作对照，不直接抄。
+3. **区分事实与推断**：原文陈述和我的归纳分开写；推断收进「局限」说明，不混进规则表。
+4. **负面清单**：不写金句堆砌、不写无锚点推断、不写背景故事、不写无法回溯的二手概念、不为凑结构灌水。
+5. **外部副作用要确认**：本地写入可直接做；push、改仓库描述/topics、公开仓库内容，先确认仓库归属再执行。
+
+## 质检
+
+```bash
+python3 scripts/check_distill.py                          # 全部产物
+python3 scripts/check_distill.py books/pyramid-principle   # 单个
+python3 scripts/check_distill.py --strict                  # 警告也视为失败
+```
+
+errors（frontmatter 缺字段、manifest 非法、sha256 格式错、公开仓发现原文 PDF）阻断；warnings（篇幅超限、金句章节、锚点不足）不阻断，但会提示。发布前跑一次，全绿再 push。
+
+## 扫描版 OCR
+
+扫描版 PDF 无文本层时，用 macOS Vision 逐页 OCR（无需 brew/pip 包）：
+
+```bash
+bash scripts/ocr_scan.sh <pdf> <output.txt> [start] [end]
+# 例：bash scripts/ocr_scan.sh ~/Books/scan.pdf /tmp/book.txt
+#     bash scripts/ocr_scan.sh ~/Books/scan.pdf /tmp/toc.txt 5 7
+```
+
+输出按 `=== PAGE N ===` 分节，页码可直接做摘录锚点。首次运行会编译 Swift 辅助程序到 `scripts/.ocr_pdf_bin`（已 gitignore）。中文识别语言设为 `zh-Hans` + `en-US`，图表内容可能丢失，需正文交叉验证。
 
 ## 蒸馏流程
 
