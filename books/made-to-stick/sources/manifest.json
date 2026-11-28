@@ -1,0 +1,20 @@
+{
+  "source": {
+    "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "author": "Chip Heath / Dan Heath",
+    "edition": "Random House 2007",
+    "private_ref": "made-to-stick-heath-2007.pdf",
+    "sha256": "d1fcdbb1671977b553284c78bb945457a111b3024c2c38e9e5332408c5433737",
+    "access": "private - author only"
+  },
+  "excerpts": [
+    {
+      "anchor": "PDF 2647-2750 (Gap Theory); PDF 4732-4880 (Sinatra Test)",
+      "claim": "See sources/notes.md for full page-anchored excerpts."
+    }
+  ],
+  "anchors": [
+    "PDF 2647-2750 Gap Theory",
+    "PDF 4732-4880 Sinatra Test"
+  ]
+}

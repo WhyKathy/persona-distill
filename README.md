@@ -27,8 +27,22 @@
 | slug | 书名 | 摘录 | 规模 | 私有原文 |
 |------|------|------|------|---------|
 | [pyramid-principle](books/pyramid-principle/) | 金字塔原理（Barbara Minto，2010 中译） | 312 页 OCR 摘录 + 9 条锚点 | 88 行 | `book-sources/pyramid-principle-minto-2010.pdf` |
+| [difficult-conversations](books/difficult-conversations/) | 高难度谈话（Stone/Patton/Heen，1999） | 272 页文本层摘录 + 双锚点 | 78 行 | `book-sources/difficult-conversations-stone-1999.pdf` |
+| [made-to-stick](books/made-to-stick/) | 让创意更有黏性（Heath 兄弟，2007） | 225 页文本层摘录 + 双锚点 | 71 行 | `book-sources/made-to-stick-heath-2007.pdf` |
+| [thinking-in-bets](books/thinking-in-bets/) | 对赌（Annie Duke，2018） | 266 页文本层摘录 + 双锚点 | 75 行 | `book-sources/thinking-in-bets-duke-2018.pdf` |
+| [thinking-in-systems](books/thinking-in-systems/) | 系统之美（Donella Meadows，2008） | 235 页文本层摘录 + 双锚点 | 76 行 | `book-sources/thinking-in-systems-meadows-2009.pdf` |
+| [mom-test](books/mom-test/) | The Mom Test（Rob Fitzpatrick，2013） | 120 页文本层摘录 + 双锚点 | 75 行 | `book-sources/mom-test-fitzpatrick-2013.pdf` |
 
-网上同类蒸馏多只做「结论先行 + MECE + SCQA」的表达层。本版从 312 页扫描版 OCR 还原原文，补入原书第 3 篇界定问题（R1/R2 四要素、五问归类）、第 9 章诊断框架 vs 逻辑树、第 7 章缺乏思想句、第 5 章归纳优于演绎与工作表旋转法。
+每本的差异化：不是重复网上已有的二手框架，而是补入原书里被集体漏掉的部分——
+
+| 书 | 网上主流 distilled | 本版补入的原书缺口 |
+|---|---|---|
+| 金字塔原理 | 结论先行 + MECE + SCQA 表达层 | 界定问题 R1/R2、诊断框架 vs 逻辑树、缺乏思想句 |
+| 高难度谈话 | 准备-交付-跟进、SBI、三段话术 | 身份对话 And Stance、第三方故事、接收反馈/道歉 |
+| 让创意更有黏性 | SUCCESs checklist + 评分表 | Gap Theory 先开后合、Sinatra Test、Velcro 记忆、Semantic Stretch、三种故事结构 |
+| 对赌 | resulting、概率化、Wanna Bet、EV | Buddy System、CUDOS 异议、后悔前置、Ulysses 契约、premortem |
+| 系统之美 | 存量流量、回路、基模、12 杠杆点 | 原书附录官方汇总：系统原则、15 条生活准则、陷阱出路清单 |
+| The Mom Test | 三规则、坏数据、好坏问题对照 | 承诺与推进、对话货币、找对话/选客户/跑流程、复盘信号清单 |
 
 ## 安装与使用
 

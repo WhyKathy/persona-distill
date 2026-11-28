@@ -1,0 +1,20 @@
+{
+  "source": {
+    "title": "Thinking in Systems: A Primer",
+    "author": "Donella H. Meadows",
+    "edition": "Earthscan 2009 (2008 copyright)",
+    "private_ref": "thinking-in-systems-meadows-2009.pdf",
+    "sha256": "7c36a258dfa10af3069a9b877b276914581788147f038c1509386783e1a99e4d",
+    "access": "private - author only"
+  },
+  "excerpts": [
+    {
+      "anchor": "PDF 6748 (principles summary); PDF 6966 (15 guidelines)",
+      "claim": "See sources/notes.md for full page-anchored excerpts."
+    }
+  ],
+  "anchors": [
+    "PDF 6748 principles summary",
+    "PDF 6966 15 guidelines"
+  ]
+}

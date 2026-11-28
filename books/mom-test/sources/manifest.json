@@ -1,0 +1,20 @@
+{
+  "source": {
+    "title": "The Mom Test",
+    "author": "Rob Fitzpatrick",
+    "edition": "v1.0 2013",
+    "private_ref": "mom-test-fitzpatrick-2013.pdf",
+    "sha256": "d41c632873a9de3af0bee1588caf664b16d8cc64326a8d3a19b06223ad3d7a74",
+    "access": "private - author only"
+  },
+  "excerpts": [
+    {
+      "anchor": "PDF 62-73 (commitment/advancement); PDF 117-118 (review signals)",
+      "claim": "See sources/notes.md for full page-anchored excerpts."
+    }
+  ],
+  "anchors": [
+    "PDF 62-73 commitment",
+    "PDF 117-118 review signals"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": {
+    "title": "Thinking in Bets",
+    "author": "Annie Duke",
+    "edition": "Portfolio/Penguin 2018",
+    "private_ref": "thinking-in-bets-duke-2018.pdf",
+    "sha256": "55dc0066ff004f66f52e469b866881ad33988e47986f39a53c2235b9efc61ea1",
+    "access": "private - author only"
+  },
+  "excerpts": [
+    {
+      "anchor": "PDF 3668-3900 (Buddy System); PDF 4663-5230 (CUDOS)",
+      "claim": "See sources/notes.md for full page-anchored excerpts."
+    }
+  ],
+  "anchors": [
+    "PDF 3668-3900 Buddy System",
+    "PDF 4663-5230 CUDOS"
+  ]
+}
