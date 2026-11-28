@@ -3,16 +3,15 @@
 
   <p>
     <a href="https://whykathy.github.io/persona-distill/"><img src="https://img.shields.io/badge/在线首页-live-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="首页"></a>
-    <img src="https://img.shields.io/badge/skills-7-7c3aed?style=for-the-badge" alt="skills">
-    <img src="https://img.shields.io/badge/persona-1-a855f7?style=for-the-badge" alt="persona">
-    <img src="https://img.shields.io/badge/books-6-06b6d4?style=for-the-badge" alt="books">
-    <img src="https://img.shields.io/badge/anchored-页码可回溯-0ea5e9?style=for-the-badge" alt="anchored">
+    <img src="https://img.shields.io/badge/页码锚点-可回溯-0ea5e9?style=for-the-badge" alt="anchored">
+    <img src="https://img.shields.io/badge/质检-check__distill.py-10b981?style=for-the-badge" alt="QC">
+    <img src="https://img.shields.io/badge/可直接调用-user--invocable-a855f7?style=for-the-badge" alt="invocable">
   </p>
 
   <p>
     <a href="https://github.com/WhyKathy/persona-distill"><img src="https://img.shields.io/badge/仓库-persona--distill-181717?style=flat-square&logo=github" alt="仓库"></a>
     <a href="https://github.com/WhyKathy/book-sources"><img src="https://img.shields.io/badge/私有原文仓-book--sources-b45309?style=flat-square&logo=github" alt="私有仓"></a>
-    <img src="https://img.shields.io/badge/QC-check__distill.py-10b981?style=flat-square" alt="QC">
+    <img src="https://img.shields.io/badge/源文本-零原文入库-64748b?style=flat-square" alt="no source">
   </p>
 </div>
 
