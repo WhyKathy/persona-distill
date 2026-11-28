@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Persona Distill - 人物与书籍蒸馏库">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b0d7a"/>
+      <stop offset="38%" stop-color="#4338ca"/>
+      <stop offset="72%" stop-color="#1d6fd6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.10"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.22"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="1200" height="300" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="760" height="300" fill="url(#dots)"/>
+    <circle cx="1055" cy="34" r="196" fill="#ffffff" opacity="0.07"/>
+    <circle cx="1140" cy="250" r="128" fill="#22d3ee" opacity="0.20"/>
+    <circle cx="905" cy="196" r="58" fill="#a78bfa" opacity="0.28"/>
+    <rect width="1200" height="300" fill="url(#sheen)"/>
+
+    <g opacity="0.5" stroke="#ffffff" stroke-width="1.2" fill="none">
+      <path d="M760 0 L760 300"/>
+      <path d="M830 0 L830 300" opacity="0.4"/>
+    </g>
+  </g>
+
+  <text x="64" y="96" font-family="'SF Mono',Menlo,Consolas,monospace" font-size="17"
+        letter-spacing="6" fill="#c4b5fd" opacity="0.95">KNOWLEDGE · DISTILLED</text>
+
+  <text x="62" y="170" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
+        font-size="66" font-weight="700" letter-spacing="-1.5" fill="#ffffff">Persona Distill</text>
+
+  <text x="64" y="212" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif"
+        font-size="23" fill="#dbeafe">把一个人的公开表达，或一本书，蒸馏成 Agent 能直接调用的紧凑 skill</text>
+
+  <g font-family="'SF Mono',Menlo,Consolas,monospace" font-size="16" fill="#ffffff">
+    <g>
+      <rect x="64" y="238" width="126" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="82" y="262">7 skills</text>
+    </g>
+    <g>
+      <rect x="200" y="238" width="136" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="218" y="262">1 persona</text>
+    </g>
+    <g>
+      <rect x="346" y="238" width="116" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="364" y="262">6 books</text>
+    </g>
+    <g>
+      <rect x="472" y="238" width="212" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
+      <text x="490" y="262">page-anchored</text>
+    </g>
+  </g>
+</svg>

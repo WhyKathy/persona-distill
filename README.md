@@ -1,41 +1,58 @@
-# Persona Distill · 人物与书籍蒸馏库
+<div align="center">
+  <img src="assets/header.svg" alt="Persona Distill" width="100%">
+
+  <p>
+    <a href="https://whykathy.github.io/persona-distill/"><img src="https://img.shields.io/badge/在线首页-live-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="首页"></a>
+    <img src="https://img.shields.io/badge/skills-7-7c3aed?style=for-the-badge" alt="skills">
+    <img src="https://img.shields.io/badge/persona-1-a855f7?style=for-the-badge" alt="persona">
+    <img src="https://img.shields.io/badge/books-6-06b6d4?style=for-the-badge" alt="books">
+    <img src="https://img.shields.io/badge/anchored-页码可回溯-0ea5e9?style=for-the-badge" alt="anchored">
+  </p>
+
+  <p>
+    <a href="https://github.com/WhyKathy/persona-distill"><img src="https://img.shields.io/badge/仓库-persona--distill-181717?style=flat-square&logo=github" alt="仓库"></a>
+    <a href="https://github.com/WhyKathy/book-sources"><img src="https://img.shields.io/badge/私有原文仓-book--sources-b45309?style=flat-square&logo=github" alt="私有仓"></a>
+    <img src="https://img.shields.io/badge/QC-check__distill.py-10b981?style=flat-square" alt="QC">
+  </p>
+</div>
 
 把一个人的公开表达（X/Twitter、博客、访谈）或一本书，蒸馏成 AI Agent 可直接调用的紧凑 `SKILL.md`。
 
-[在线首页](https://whykathy.github.io/persona-distill/) · [仓库](https://github.com/WhyKathy/persona-distill) · [私有原文仓](https://github.com/WhyKathy/book-sources)
+---
 
-## 能用来干什么
+## 🎯 能用来干什么
 
-| 场景 | 怎么说 |
-|------|--------|
-| 视角咨询 | 「用 Karpathy 的视角审我这个 Agent 进化方案」 |
-| 表达重构 | 「按金字塔原理重组这段汇报」 |
-| 多视角质疑 | 装几个 persona，让它们互相 challenge 你的判断 |
+| | 场景 | 怎么说 |
+|:--:|------|--------|
+| 🔍 | **视角咨询** | 「用 Karpathy 的视角审我这个 Agent 进化方案」 |
+| ✍️ | **表达重构** | 「按金字塔原理重组这段汇报」 |
+| ⚔️ | **多视角质疑** | 装几个 persona，让它们互相 challenge 你的判断 |
 
-产物是从有限样本归纳的**解释性框架**，不是本人；边界见文末「局限」。
+> [!NOTE]
+> 产物是从有限样本归纳的**解释性框架**，不是本人。用于借一个高质量对抗视角，不用于事实核查或投资建议。边界见文末「局限」。
 
-## 已收录
+## 📚 已收录
 
-### 人物
+### 🧠 人物
 
 | slug | 对象 | 语料 | 规模 | 来源 |
-|------|------|------|------|------|
-| [karpathy](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | https://x.com/karpathy |
+|------|------|------|:----:|------|
+| [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
 
-### 书籍
+### 📖 书籍
 
 | slug | 书名 | 摘录 | 规模 | 私有原文 |
-|------|------|------|------|---------|
-| [pyramid-principle](books/pyramid-principle/) | 金字塔原理（Barbara Minto，2010 中译） | 312 页 OCR 摘录 + 9 条锚点 | 88 行 | `book-sources/pyramid-principle-minto-2010.pdf` |
-| [difficult-conversations](books/difficult-conversations/) | 高难度谈话（Stone/Patton/Heen，1999） | 272 页文本层摘录 + 双锚点 | 78 行 | `book-sources/difficult-conversations-stone-1999.pdf` |
-| [made-to-stick](books/made-to-stick/) | 让创意更有黏性（Heath 兄弟，2007） | 225 页文本层摘录 + 双锚点 | 71 行 | `book-sources/made-to-stick-heath-2007.pdf` |
-| [thinking-in-bets](books/thinking-in-bets/) | 对赌（Annie Duke，2018） | 266 页文本层摘录 + 双锚点 | 75 行 | `book-sources/thinking-in-bets-duke-2018.pdf` |
-| [thinking-in-systems](books/thinking-in-systems/) | 系统之美（Donella Meadows，2008） | 235 页文本层摘录 + 双锚点 | 76 行 | `book-sources/thinking-in-systems-meadows-2009.pdf` |
-| [mom-test](books/mom-test/) | The Mom Test（Rob Fitzpatrick，2013） | 120 页文本层摘录 + 双锚点 | 75 行 | `book-sources/mom-test-fitzpatrick-2013.pdf` |
+|------|------|------|:----:|---------|
+| [`pyramid-principle`](books/pyramid-principle/) | 🟡 金字塔原理（Minto，2010 中译） | 312 页 🔍OCR + 9 锚点 | 88 行 | `pyramid-principle-minto-2010.pdf` |
+| [`difficult-conversations`](books/difficult-conversations/) | 🟢 高难度谈话（Stone/Patton/Heen，1999） | 272 页 📄文本层 + 双锚点 | 78 行 | `difficult-conversations-stone-1999.pdf` |
+| [`made-to-stick`](books/made-to-stick/) | 🟠 让创意更有黏性（Heath 兄弟，2007） | 225 页 📄文本层 + 双锚点 | 71 行 | `made-to-stick-heath-2007.pdf` |
+| [`thinking-in-bets`](books/thinking-in-bets/) | 🔴 对赌（Annie Duke，2018） | 266 页 📄文本层 + 双锚点 | 75 行 | `thinking-in-bets-duke-2018.pdf` |
+| [`thinking-in-systems`](books/thinking-in-systems/) | 🔵 系统之美（Meadows，2008） | 235 页 📄文本层 + 双锚点 | 76 行 | `thinking-in-systems-meadows-2009.pdf` |
+| [`mom-test`](books/mom-test/) | 🟣 The Mom Test（Fitzpatrick，2013） | 120 页 📄文本层 + 双锚点 | 75 行 | `mom-test-fitzpatrick-2013.pdf` |
 
-每本的差异化：不是重复网上已有的二手框架，而是补入原书里被集体漏掉的部分——
+**每一本的差异化**：不是重复网上已有的二手框架，而是补入原书里被集体漏掉的部分。
 
-| 书 | 网上主流 distilled | 本版补入的原书缺口 |
+| 书 | 网上主流 distilled | ✅ 本版补入的原书缺口 |
 |---|---|---|
 | 金字塔原理 | 结论先行 + MECE + SCQA 表达层 | 界定问题 R1/R2、诊断框架 vs 逻辑树、缺乏思想句 |
 | 高难度谈话 | 准备-交付-跟进、SBI、三段话术 | 身份对话 And Stance、第三方故事、接收反馈/道歉 |
@@ -44,40 +61,43 @@
 | 系统之美 | 存量流量、回路、基模、12 杠杆点 | 原书附录官方汇总：系统原则、15 条生活准则、陷阱出路清单 |
 | The Mom Test | 三规则、坏数据、好坏问题对照 | 承诺与推进、对话货币、找对话/选客户/跑流程、复盘信号清单 |
 
-## 安装与使用
+## ⚡ 安装与使用
 
 ```bash
-cp -r people/karpathy        ~/.workbuddy/skills/karpathy-persona
+cp -r people/karpathy         ~/.workbuddy/skills/karpathy-persona
 cp -r books/pyramid-principle ~/.workbuddy/skills/pyramid-principle
 # Claude Code 换用 ~/.claude/skills/
 ```
 
 安装后直接在对话里说触发词即可，例如「用 Karpathy 的视角看…」「按金字塔原理重组这段」。
 
-## 新增蒸馏产物
+> [!TIP]
+> 只装你当下要用的。skill 一多，激活判断会互相干扰——按需装、用完删，比一次性装满更有效。
+
+## 🧩 新增蒸馏产物
 
 一个产物 = 一个自包含目录，复制整个目录到 skills 目录即可用。
 
-```
+```text
 people/<slug>/     # 人物人格：SKILL.md + tweets.md（公开表达，可直接放）
 books/<slug>/      # 书籍蒸馏：SKILL.md + sources/（只放摘录与指针，不放原文）
 ```
 
-### 人物（X/Twitter）
+### 👤 人物（X/Twitter）
 
 1. `username → 数字 ID → 分页推文`：AgentEarth 的 `ae_x_twitter_getusersbyusername` + `ae_x_twitter_getusersposts`
 2. 整理 `tweets.md`：只收本人原创，按时间倒序，保留互动数据与引用上下文，编号 T01…
 3. 归纳 `SKILL.md`：抽思维模型 + 启发 + 表达 DNA，每条结论标 T 编号
 4. 安装：`cp -r people/<slug> ~/.workbuddy/skills/<slug>`
 
-### 书籍（原文不进公开仓）
+### 📗 书籍（原文不进公开仓）
 
 本仓库只放蒸馏产物和摘录，**不放 PDF/EPUB 原文**。原文存私有仓 `book-sources`，靠 `manifest.json` 的指针 + SHA256 关联。`.gitignore` 已排除 `*.pdf` `*.epub` `*.mobi` `*.azw3`。
 
 | 模式 | 公开仓库放 | 私有仓放 | 适用 |
-|------|-----------|---------|------|
-| **A 纯摘录** | `SKILL.md` + `sources/notes.md`（摘录 + 章节/页码锚点） | 无（`private_ref: null`） | 不允许留存原文，或不需要复核 |
-| **B 指针引用**（推荐） | 同 A + `sources/manifest.json` | PDF 原文，文件名与 `private_ref` 对应 | 需要复核摘录 / 未来重蒸馏 / 多版本比对 |
+|:----:|-----------|---------|------|
+| **A** 纯摘录 | `SKILL.md` + `sources/notes.md`（摘录 + 页码锚点） | 无（`private_ref: null`） | 不允许留存原文，或不需要复核 |
+| **B** 指针引用 ⭐ | 同 A + `sources/manifest.json` | PDF 原文，文件名与 `private_ref` 对应 | 需要复核 / 未来重蒸馏 / 多版本比对 |
 
 流程：
 
@@ -106,21 +126,21 @@ books/<slug>/      # 书籍蒸馏：SKILL.md + sources/（只放摘录与指针�
 }
 ```
 
-## 产物规范
+## 📐 产物规范
 
 `SKILL.md` 必含：frontmatter（`name` / `description` / `version` / `allowed-tools` / `user-invocable`）、激活触发词、核心思维模型/判断框架、决策启发（规则表）、表达 DNA（人物必需 / 方法论可选）、运作协议、局限说明。不写金句堆砌，不写长篇背景。目标 60–80 行，上限 100 行。
 
-准入规则，每条写进 `SKILL.md` 的结论都要满足：
+准入规则——每条写进 `SKILL.md` 的结论都要满足：
 
-| 规则 | 要求 |
-|------|------|
-| 可回溯 | 人物结论带 T 编号，书籍结论带书页/PDF 页码锚点；`notes.md` 至少 5 处锚点 |
-| 一手优先 | 从原文/原始推文归纳；网上二手蒸馏只作对照，不直接抄 |
-| 事实与推断分开 | 原文陈述和归纳分层写；推断收进「局限」，不混进规则表 |
-| 负面清单 | 不写金句堆砌、无锚点推断、背景故事、无法回溯的二手概念，不为凑结构灌水 |
-| 外部副作用先确认 | 本地写入可直接做；push、改仓库描述/topics、公开仓库内容先确认归属 |
+| | 规则 | 要求 |
+|:--:|------|------|
+| 🎯 | **可回溯** | 人物结论带 T 编号，书籍结论带书页/PDF 锚点；`notes.md` 至少 5 处锚点 |
+| 📚 | **一手优先** | 从原文/原始推文归纳；网上二手蒸馏只作对照，不直接抄 |
+| 🔀 | **事实与推断分开** | 原文陈述和归纳分层写；推断收进「局限」，不混进规则表 |
+| 🚫 | **负面清单** | 不写金句堆砌、无锚点推断、背景故事、无法回溯的二手概念，不为凑结构灌水 |
+| ✋ | **副作用先确认** | 本地写入可直接做；push、改仓库描述/topics、公开仓库内容先确认 |
 
-## 质检与工具
+## 🔧 质检与工具
 
 ```bash
 python3 scripts/check_distill.py                          # 全部产物
@@ -128,7 +148,7 @@ python3 scripts/check_distill.py books/pyramid-principle   # 单个
 python3 scripts/check_distill.py --strict                  # 警告也视为失败
 ```
 
-errors（frontmatter 缺字段、manifest 非法、sha256 格式错、公开仓发现原文 PDF）阻断；warnings（篇幅超限、金句章节、锚点不足）不阻断。发布前跑一次，全绿再 push。
+🛑 **errors**（frontmatter 缺字段、manifest 非法、sha256 格式错、公开仓发现原文 PDF）阻断；⚠️ **warnings**（篇幅超限、金句章节、锚点不足）不阻断。发布前跑一次，全绿再 push。
 
 扫描版 PDF 无文本层时，用 macOS Vision 逐页 OCR（无需 brew/pip 包）：
 
@@ -138,8 +158,15 @@ bash scripts/ocr_scan.sh <pdf> <output.txt> [start] [end]
 #     bash scripts/ocr_scan.sh ~/Books/scan.pdf /tmp/toc.txt 5 7
 ```
 
-输出按 `=== PAGE N ===` 分节，页码可直接做锚点。首次运行编译 Swift 辅助程序到 `scripts/.ocr_pdf_bin`（已 gitignore）。识别语言 `zh-Hans` + `en-US`；图表内容可能丢失，需正文交叉验证。新增产物后重跑 `python3 scripts/build_index.py` 更新首页卡片。
+输出按 `=== PAGE N ===` 分节，页码可直接做锚点。首次运行编译 Swift 辅助程序到 `scripts/.ocr_pdf_bin`（已 gitignore）。识别语言 `zh-Hans` + `en-US`。
 
-## 局限
+> [!WARNING]
+> OCR 对图表、脚注、公式的识别不可靠，关键结论需回原文交叉验证。新增产物后记得重跑 `python3 scripts/build_index.py`，否则首页卡片不会更新。
 
-蒸馏产物是从有限样本归纳的解释性框架，不是本人；不用于事实核查或投资建议。人物样本多为高互动时间线精选，存在选择偏差。书籍摘录锚点（章节/页码）依赖原版本，换版后需重新核对。OCR 对图表、脚注、公式的识别不可靠，关键结论以原文为准。
+## ⚠️ 局限
+
+蒸馏产物是从有限样本归纳的解释性框架，不是本人。人物样本多为高互动时间线精选，存在选择偏差。书籍摘录锚点（章节/页码）依赖原版本，换版后需重新核对。
+
+<div align="center">
+  <sub>Built for agent-augmented thinking · 摘录可回溯，推断有边界</sub>
+</div>
