@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Persona &amp; Book Distill · 蒸馏库</title>
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --line:#d8dee4; --bg:#ffffff; --soft:#f6f8fa; --accent:#0969da; --purple:#8250df; --green:#1a7f37; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  header { padding:28px 32px 20px; border-bottom:1px solid var(--line); }
+  h1 { margin:0 0 6px; font-size:26px; letter-spacing:.2px; }
+  header p { margin:0; color:var(--muted); }
+  nav { margin-top:14px; display:flex; flex-wrap:wrap; gap:16px; }
+  nav a { color:var(--accent); text-decoration:none; font-size:14px; }
+  nav a:hover { text-decoration:underline; }
+  main { display:grid; grid-template-columns:240px minmax(0,1fr); gap:32px; padding:28px 32px 60px; max-width:1400px; margin:0 auto; }
+  aside { border-right:1px solid var(--line); padding-right:20px; max-height:calc(100vh - 90px); overflow:auto; position:sticky; top:20px; }
+  aside h2 { font-size:14px; color:var(--muted); margin:18px 0 8px; font-weight:600; }
+  aside h2:first-child { margin-top:0; }
+  aside a { display:block; padding:4px 8px; margin:2px -8px; border-radius:6px; color:var(--fg); text-decoration:none; font-size:14px; }
+  aside a:hover { background:var(--soft); }
+  .stat { display:flex; justify-content:space-between; padding:5px 8px; margin:2px -8px; font-size:14px; border-radius:6px; }
+  .stat:hover { background:var(--soft); }
+  .stat b { font-variant-numeric:tabular-nums; }
+  .content { min-width:0; }
+  .content > h2 { font-size:19px; margin:34px 0 14px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  .content > h2:first-child { margin-top:0; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:16px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:18px 20px; background:var(--bg); }
+  .card:hover { border-color:var(--accent); }
+  .card-head { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+  .badge { font-size:12px; padding:2px 8px; border-radius:20px; font-weight:600; }
+  .badge-person { color:var(--purple); background:#f3ebff; }
+  .badge-book { color:var(--green); background:#eaf6ee; }
+  .slug { font-size:13px; color:var(--muted); }
+  .card h3 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0 0 14px; color:var(--muted); font-size:14px; }
+  .meta { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+  .meta span { font-size:12px; background:var(--soft); border:1px solid var(--line); border-radius:6px; padding:2px 8px; color:var(--fg); }
+  .install { background:var(--soft); border:1px solid var(--line); border-radius:6px; padding:8px 10px; margin-bottom:12px; }
+  .install code { font-size:12px; word-break:break-all; }
+  .card-links a { font-size:13px; margin-right:14px; }
+  #usage { background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:16px 20px; margin-top:34px; }
+  #usage h2 { margin:0 0 8px; font-size:16px; border:0; padding:0; }
+  #usage p { margin:0 0 8px; }
+  #usage code { background:var(--bg); border:1px solid var(--line); padding:1px 5px; border-radius:4px; font-size:13px; }
+  @media (max-width:860px) { main { grid-template-columns:1fr; padding:20px; } aside { position:static; max-height:none; border-right:0; border-bottom:1px solid var(--line); padding:0 0 16px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Persona &amp; Book Distill</h1>
+  <p>把一个人的公开表达或一本书，蒸馏成可被 AI Agent 直接调用的紧凑 <code>skill</code>。</p>
+  <nav>
+    <a href="README.md">使用说明</a>
+    <a href="https://github.com/WhyKathy/persona-distill">GitHub 仓库</a>
+    <a href="#usage">安装方式</a>
+  </nav>
+</header>
+<main>
+  <aside id="side">
+    <!-- stats:start --><h2>概览</h2><div class="stat"><span>蒸馏产物</span><b>2</b></div><div class="stat"><span>人物人格</span><b>1</b></div><div class="stat"><span>书籍方法论</span><b>1</b></div><!-- stats:end -->
+    <h2>分类</h2>
+    <a href="#people">人物人格</a>
+    <a href="#books">书籍方法论</a>
+    <h2>约定</h2>
+    <a href="README.md">蒸馏准入规则</a>
+    <a href="README.md">质检命令</a>
+    <a href="README.md">扫描版 OCR</a>
+  </aside>
+  <div class="content">
+    <!-- cards:start --><h2 id="people">人物人格</h2><div class="cards"><article class="card"><div class="card-head"><span class="badge badge-person">人物</span><code class="slug">karpathy</code></div><h3>karpathy</h3><p>Andrej Karpathy 人格视角</p><div class="meta"><span>68 行</span><span>v1.0.0</span><span>30 条语料</span></div><div class="install"><code>cp -r people/karpathy ~/.workbuddy/skills/karpathy-persona</code></div><nav class="card-links"><a href="https://github.com/WhyKathy/persona-distill/blob/master/people/karpathy/SKILL.md">SKILL.md</a><a href="https://github.com/WhyKathy/persona-distill/blob/master/people/karpathy/tweets.md">原始语料</a></nav></article></div><h2 id="books">书籍方法论</h2><div class="cards"><article class="card"><div class="card-head"><span class="badge badge-book">书籍</span><code class="slug">pyramid-principle</code></div><h3>pyramid-principle</h3><p>明托金字塔原理实战：结论先行、以上统下、MECE 分组、逻辑递进</p><div class="meta"><span>88 行</span><span>v1.0.0</span><span>摘录 + 私有原文</span></div><div class="install"><code>cp -r books/pyramid-principle ~/.workbuddy/skills/pyramid-principle</code></div><nav class="card-links"><a href="https://github.com/WhyKathy/persona-distill/blob/master/books/pyramid-principle/SKILL.md">SKILL.md</a><a href="https://github.com/WhyKathy/persona-distill/blob/master/books/pyramid-principle/sources/notes.md">摘录笔记</a><a href="https://github.com/WhyKathy/persona-distill/blob/master/books/pyramid-principle/sources/manifest.json">manifest</a></nav></article></div><!-- cards:end -->
+    <section id="usage">
+      <h2>怎么用</h2>
+      <p>复制整个目录到 skills 目录即可触发，例如 <code>cp -r books/pyramid-principle ~/.workbuddy/skills/pyramid-principle</code>。每张卡片都给出了对应命令。</p>
+      <p>所有结论带锚点可回溯；书籍原文存私有仓库，公开仓只放摘录与指针。发布前用 <code>python3 scripts/check_distill.py</code> 质检。</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
