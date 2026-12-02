@@ -24,6 +24,7 @@
 | | 场景 | 怎么说 |
 |:--:|------|--------|
 | 🔍 | **视角咨询** | 「用 Karpathy 的视角审我这个 Agent 进化方案」 |
+| 🥔 | **工程复盘** | 「用土豆姐的视角看我这个编码循环哪里是瓶颈」 |
 | ✍️ | **表达重构** | 「按金字塔原理重组这段汇报」 |
 | ⚔️ | **多视角质疑** | 装几个 persona，让它们互相 challenge 你的判断 |
 
@@ -37,6 +38,7 @@
 | slug | 对象 | 语料 | 规模 | 来源 |
 |------|------|------|:----:|------|
 | [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
+| [`poteto`](people/poteto/) | 🥔 Lauren Tan（土豆姐） | 35 条原创推文（2026-11~12） | 67 行 | [x.com/poteto](https://x.com/poteto) |
 
 ### 📖 书籍
 
