@@ -25,6 +25,7 @@
 |:--:|------|--------|
 | 🔍 | **视角咨询** | 「用 Karpathy 的视角审我这个 Agent 进化方案」 |
 | 🥔 | **工程复盘** | 「用土豆姐的视角看我这个编码循环哪里是瓶颈」 |
+| 📊 | **评审计量** | 「用 Hamel 的视角看我这个 eval 能不能信」 |
 | ✍️ | **表达重构** | 「按金字塔原理重组这段汇报」 |
 | ⚔️ | **多视角质疑** | 装几个 persona，让它们互相 challenge 你的判断 |
 
@@ -39,6 +40,7 @@
 |:----:|------|------|------|:----:|------|
 | <img src="assets/avatars/karpathy.jpg" width="44" height="44" alt="Andrej Karpathy"> | [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
 | <img src="assets/avatars/poteto.jpg" width="44" height="44" alt="Lauren Tan"> | [`poteto`](people/poteto/) | 🥔 Lauren Tan（土豆姐） | 35 条原创推文（2026-11~12） | 67 行 | [x.com/poteto](https://x.com/poteto) |
+| <img src="assets/avatars/hamel-husain.jpg" width="44" height="44" alt="Hamel Husain"> | [`hamel-husain`](people/hamel-husain/) | 📊 Hamel Husain | 32 条原创推文（2026-09~12） | 66 行 | [x.com/HamelHusain](https://x.com/HamelHusain) |
 
 <sub>头像抓取自各自公开 X 资料页，版权归本人所有。</sub>
 

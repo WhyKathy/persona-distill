@@ -48,11 +48,11 @@
   <g font-family="'SF Mono',Menlo,Consolas,monospace" font-size="16" fill="#ffffff">
     <g>
       <rect x="64" y="238" width="126" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
-      <text x="82" y="262">8 skills</text>
+      <text x="82" y="262">9 skills</text>
     </g>
     <g>
       <rect x="200" y="238" width="136" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
-      <text x="218" y="262">2 persona</text>
+      <text x="218" y="262">3 persona</text>
     </g>
     <g>
       <rect x="346" y="238" width="116" height="36" rx="18" fill="url(#chip)" stroke="#ffffff" stroke-opacity="0.28"/>
