@@ -94,6 +94,7 @@ def collect(group: str) -> list[dict]:
             "group": group,
             "badge": "人物" if group == "people" else "书籍",
             "badge_cls": "badge-person" if group == "people" else "badge-book",
+            "avatar": fm.get("avatar", "") if group == "people" else "",
             "desc": desc,
             "meta": meta,
             "install": install,
@@ -119,6 +120,11 @@ def render_cards(cards: list[dict]) -> str:
     for c in cards:
         out.append('<article class="card">')
         out.append('<div class="card-head">')
+        if c["avatar"]:
+            out.append(
+                f'<img class="avatar" src="{html.escape(c["avatar"], quote=True)}" '
+                f'alt="{html.escape(c["slug"], quote=True)} avatar">'
+            )
         out.append(f'<span class="badge {c["badge_cls"]}">{c["badge"]}</span>')
         out.append(f'<code class="slug">{html.escape(c["slug"])}</code>')
         out.append('</div>')

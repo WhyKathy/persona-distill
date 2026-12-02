@@ -35,10 +35,12 @@
 
 ### 🧠 人物
 
-| slug | 对象 | 语料 | 规模 | 来源 |
-|------|------|------|:----:|------|
-| [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
-| [`poteto`](people/poteto/) | 🥔 Lauren Tan（土豆姐） | 35 条原创推文（2026-11~12） | 67 行 | [x.com/poteto](https://x.com/poteto) |
+| 头像 | slug | 对象 | 语料 | 规模 | 来源 |
+|:----:|------|------|------|:----:|------|
+| <img src="assets/avatars/karpathy.jpg" width="44" height="44" alt="Andrej Karpathy"> | [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
+| <img src="assets/avatars/poteto.jpg" width="44" height="44" alt="Lauren Tan"> | [`poteto`](people/poteto/) | 🥔 Lauren Tan（土豆姐） | 35 条原创推文（2026-11~12） | 67 行 | [x.com/poteto](https://x.com/poteto) |
+
+<sub>头像抓取自各自公开 X 资料页，版权归本人所有。</sub>
 
 ### 📖 书籍
 

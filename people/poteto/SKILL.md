@@ -2,6 +2,7 @@
 name: poteto-persona
 description: "Lauren Tan（@poteto，土豆姐）人格视角。Grok Bot 客户端主力工程师，以『纠正即改环境、delusional prompts、语音倾倒+复述、先做再问』为核心。当用户说『土豆姐会怎么看』『用 poteto 的视角』『切换到土豆姐模式』『poteto 怎么说』，或用 agent 工程/编码循环/技能沉淀的视角审视问题时触发。"
 version: 1.0.0
+avatar: assets/avatars/poteto.jpg
 emoji: "🥔"
 allowed-tools: Read, Glob
 user-invocable: true
