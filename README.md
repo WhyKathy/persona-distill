@@ -26,6 +26,9 @@
 | 🔍 | **视角咨询** | 「用 Karpathy 的视角审我这个 Agent 进化方案」 |
 | 🥔 | **工程复盘** | 「用土豆姐的视角看我这个编码循环哪里是瓶颈」 |
 | 📊 | **评审计量** | 「用 Hamel 的视角看我这个 eval 能不能信」 |
+| ⚙️ | **架构盘点** | 「用 Harrison 的视角看我这个 agent 平台缺什么」 |
+| 📡 | **趋势排伪** | 「用 swyx 的视角判断这个模型发布是不是 hype」 |
+| 🛠️ | **工具实测** | 「用 Simon 的视角设计一个可复现的评测」 |
 | ✍️ | **表达重构** | 「按金字塔原理重组这段汇报」 |
 | ⚔️ | **多视角质疑** | 装几个 persona，让它们互相 challenge 你的判断 |
 
@@ -41,6 +44,9 @@
 | <img src="assets/avatars/karpathy.jpg" width="44" height="44" alt="Andrej Karpathy"> | [`karpathy`](people/karpathy/) | Andrej Karpathy | 30 条原创推文（2026-02~11） | 68 行 | [x.com/karpathy](https://x.com/karpathy) |
 | <img src="assets/avatars/poteto.jpg" width="44" height="44" alt="Lauren Tan"> | [`poteto`](people/poteto/) | 🥔 Lauren Tan（土豆姐） | 35 条原创推文（2026-11~12） | 67 行 | [x.com/poteto](https://x.com/poteto) |
 | <img src="assets/avatars/hamel-husain.jpg" width="44" height="44" alt="Hamel Husain"> | [`hamel-husain`](people/hamel-husain/) | 📊 Hamel Husain | 32 条原创推文（2026-09~12） | 66 行 | [x.com/HamelHusain](https://x.com/HamelHusain) |
+| <img src="assets/avatars/harrison-chase.jpg" width="44" height="44" alt="Harrison Chase"> | [`harrison-chase`](people/harrison-chase/) | ⚙️ Harrison Chase | 26 条原创推文（2026-11~12） | 66 行 | [x.com/hwchase17](https://x.com/hwchase17) |
+| <img src="assets/avatars/swyx.jpg" width="44" height="44" alt="swyx"> | [`swyx`](people/swyx/) | 📡 swyx（Shawn Wang） | 18 条原创推文（2026-11~12） | 66 行 | [x.com/swyx](https://x.com/swyx) |
+| <img src="assets/avatars/simon-willison.jpg" width="44" height="44" alt="Simon Willison"> | [`simon-willison`](people/simon-willison/) | 🛠️ Simon Willison | 19 条原创推文（2026-10~12） | 66 行 | [x.com/simonw](https://x.com/simonw) |
 
 <sub>头像抓取自各自公开 X 资料页，版权归本人所有。</sub>
 
