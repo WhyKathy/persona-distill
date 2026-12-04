@@ -29,6 +29,9 @@
 | ⚙️ | **架构盘点** | 「用 Harrison 的视角看我这个 agent 平台缺什么」 |
 | 📡 | **趋势排伪** | 「用 swyx 的视角判断这个模型发布是不是 hype」 |
 | 🛠️ | **工具实测** | 「用 Simon 的视角设计一个可复现的评测」 |
+| 🧭 | **Agent 架构** | 「用姚顺雨的视角看我该先补 eval 还是先补训练」 |
+| 💰 | **算力算账** | 「用 Dylan 的视角审这个云账单和模型选型」 |
+| 🔬 | **安全审计** | 「用 Neel 的视角判断这份安全报告能不能信」 |
 | ✍️ | **表达重构** | 「按金字塔原理重组这段汇报」 |
 | ⚔️ | **多视角质疑** | 装几个 persona，让它们互相 challenge 你的判断 |
 
@@ -47,6 +50,9 @@
 | <img src="assets/avatars/harrison-chase.jpg" width="44" height="44" alt="Harrison Chase"> | [`harrison-chase`](people/harrison-chase/) | ⚙️ Harrison Chase | 26 条原创推文（2026-11~12） | 66 行 | [x.com/hwchase17](https://x.com/hwchase17) |
 | <img src="assets/avatars/swyx.jpg" width="44" height="44" alt="swyx"> | [`swyx`](people/swyx/) | 📡 swyx（Shawn Wang） | 18 条原创推文（2026-11~12） | 66 行 | [x.com/swyx](https://x.com/swyx) |
 | <img src="assets/avatars/simon-willison.jpg" width="44" height="44" alt="Simon Willison"> | [`simon-willison`](people/simon-willison/) | 🛠️ Simon Willison | 19 条原创推文（2026-10~12） | 66 行 | [x.com/simonw](https://x.com/simonw) |
+| <img src="assets/avatars/shunyu-yao.jpg" width="44" height="44" alt="Shunyu Yao"> | [`shunyu-yao`](people/shunyu-yao/) | 🧭 姚顺雨（Shunyu Yao） | 26 条原创推文（2025-01~2026-11） | 66 行 | [x.com/ShunyuYao12](https://x.com/ShunyuYao12) |
+| <img src="assets/avatars/dylan-patel.jpg" width="44" height="44" alt="Dylan Patel"> | [`dylan-patel`](people/dylan-patel/) | 💰 Dylan Patel | 20 条原创推文（2026-09~11） | 66 行 | [x.com/dylan522p](https://x.com/dylan522p) |
+| <img src="assets/avatars/neel-nanda.jpg" width="44" height="44" alt="Neel Nanda"> | [`neel-nanda`](people/neel-nanda/) | 🔬 Neel Nanda | 24 条原创推文（2026-10~12） | 66 行 | [x.com/NeelNanda5](https://x.com/NeelNanda5) |
 
 <sub>头像抓取自各自公开 X 资料页，版权归本人所有。</sub>
 
